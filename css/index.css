@@ -1,0 +1,27 @@
+table {
+    border: black 3px solid;
+    width: 100%;
+    height: 400px;
+}
+
+td {
+    border: black 2px solid;
+}
+
+tr {
+    border: black 3px solid;
+    height: 400px;
+}
+
+.world {
+    height: 50px;
+}
+
+.up {
+    height: 50px;
+}
+
+.lock {
+    width: 20%;
+    border: #000000 2px solid;
+}

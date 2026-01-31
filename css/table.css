@@ -1,0 +1,20 @@
+table {
+    border: black 1px solid;
+    width: 100%
+}
+
+tr {
+    height: 100px;
+}
+
+td {
+    border: black 1px solid;
+}
+
+.body {
+    height: 300px;
+}
+
+.nav {
+    width: 20%;
+}
